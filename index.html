@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hauptmenü</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0a0a0e;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .menu-container {
+            background: #14141d;
+            border: 1px solid #222230;
+            border-radius: 12px;
+            padding: 40px 30px;
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        p.subtitle {
+            font-size: 14px;
+            color: #888899;
+            margin-bottom: 30px;
+        }
+
+        .button-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .menu-btn {
+            display: block;
+            background-color: #22222e;
+            border: 1px solid #3a3a4c;
+            color: #ffffff;
+            padding: 14px 20px;
+            font-size: 15px;
+            font-weight: 600;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .menu-btn:hover {
+            background-color: #0088cc;
+            border-color: #00aabb;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 136, 204, 0.4);
+        }
+
+        /* Spezieller Highlight-Look für den Simulator */
+        .menu-btn.featured {
+            border-color: #0088cc;
+            background: linear-gradient(135deg, #182535 0%, #22222e 100%);
+        }
+
+        .menu-btn.featured:hover {
+            background: #0088cc;
+        }
+
+        .footer-tag {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #555566;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <h1>Hauptmenü</h1>
+        <p class="subtitle">Wähle eine Anwendung aus</p>
+
+        <div class="button-list">
+            <!-- 1. BUTTON: Windkanal-Simulation -->
+            <!-- Ersetze 'index.html' durch den Dateinamen deiner Simulations-Datei -->
+            <a href="index.html" class="menu-btn featured">
+                💨 Windkanal-Simulation
+            </a>
+
+            <!-- 2. BUTTON (Platzhalter für deinen 2. Link) -->
+            <a href="https://deine-ziel-url-2.com" class="menu-btn">
+                🔗 Zweite Anwendung
+            </a>
+
+            <!-- 3. BUTTON (Platzhalter für deinen 3. Link) -->
+            <a href="https://deine-ziel-url-3.com" class="menu-btn">
+                🔗 Dritte Anwendung
+            </a>
+
+            <!-- 4. BUTTON (Platzhalter für deinen 4. Link) -->
+            <a href="https://deine-ziel-url-4.com" class="menu-btn">
+                🔗 Vierte Anwendung
+            </a>
+        </div>
+
+        <div class="footer-tag">
+            © Mats
+        </div>
+    </div>
+
+</body>
+</html>
